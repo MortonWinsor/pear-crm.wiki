@@ -1,6 +1,6 @@
 This is a copy of the install.txt file, screenshots will be added later.
 
-Installing pear crm requires a little technical knowledge, if you need help please contact the developers pear-crm@mortonwinsor.co.uk.0
+Installing pear crm requires a little technical knowledge, if you need help please contact the developers pear-crm@mortonwinsor.co.uk.
 
 To install pear crm onto your computer, you will need to install a webserver with php, and a database server.  Pear crm has been developed using mySQL but Laravel has drivers for other database so they may work but have not been tested.
 
